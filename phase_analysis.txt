@@ -1,0 +1,12 @@
+Analyzing food_delivery...                                      
+
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\catalog\presentation\screens\browse_screen.dart:82:21 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\catalog\presentation\screens\browse_screen.dart:128:21 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\features\catalog\presentation\screens\browse_screen.dart:149:21 - deprecated_member_use
+   info - Unnecessary use of multiple underscores - lib\features\catalog\presentation\screens\restaurant_details_screen.dart:29:34 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\features\catalog\presentation\screens\restaurant_details_screen.dart:29:38 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\features\catalog\presentation\screens\restaurant_details_screen.dart:180:32 - unnecessary_underscores
+   info - Unnecessary use of multiple underscores - lib\features\catalog\presentation\screens\restaurant_details_screen.dart:180:36 - unnecessary_underscores
+  error - The function 'StateProvider' isn't defined - lib\features\location\presentation\providers\address_providers.dart:18:38 - undefined_function
+
+8 issues found. (ran in 21.0s)

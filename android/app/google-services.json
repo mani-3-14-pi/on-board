@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "95024660034",
+    "project_id": "on-boarding-ce2bc",
+    "storage_bucket": "on-boarding-ce2bc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:95024660034:android:694862aa628d653f11f7db",
+        "android_client_info": {
+          "package_name": "com.example.food_delivery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACMaJpgQstzTVOapFpO9Hq5TOiud8xwYo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
